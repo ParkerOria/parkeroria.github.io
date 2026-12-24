@@ -21,6 +21,9 @@
 
             </ul>
         </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" onclick="toggleDarkMode()">
+            <img src="./assets/sun.png" data-light-icon="./assets/sun.png" data-dark-icon="./assets/moon.png" alt="" aria-hidden="true">
+        </button>
     </nav>
     <nav id="hamburger-nav">
         <div class="logo">Parker Oria</div>
@@ -40,6 +43,9 @@
                 <!-- </ul> -->
             </div>
         </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" onclick="toggleDarkMode()">
+            <img src="./assets/sun.png" data-light-icon="./assets/sun.png" data-dark-icon="./assets/moon.png" alt="" aria-hidden="true">
+        </button>
     </nav>
     <section id="profile">
         <div class="section__pic-container">
@@ -58,9 +64,9 @@
                 </button>
             </div>
             <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="My LinkedIn profile"
+                <img src="./assets/linkedin.png" data-light-src="./assets/linkedin.png" data-dark-src="./assets/linkedinDARK.png" alt="My LinkedIn profile"
                 class="icon" onclick="location.href='https://www.linkedin.com/in/parker-oria/'">
-                <img src="./assets/github.png" alt="My Github profile"
+                <img src="./assets/github.png" data-light-src="./assets/github.png" data-dark-src="./assets/githubDARK.png" alt="My Github profile"
                 class="icon" onclick="location.href='https://github.com/ParkerOria'">
             </div>
         </div>
@@ -84,7 +90,7 @@
                         <p>Since January 2026<br />Peer Advisor</p>
                     </div>
                     <div class="details-container">
-                        <img src="./assets/education.png" alt="Education Icon"
+                        <img src="./assets/education.png" data-light-src="./assets/education.png" data-dark-src="./assets/educationDARK.png" alt="Education Icon"
                         class="icon">
                         <h3>Education</h3>
                         <p>B.S. in Computer Science<br/>Concentration in <b>Cyber Security</b><br/>California State University Fullerton</p>
@@ -105,7 +111,7 @@
                 </div>
             </div>
         </div>
-        <img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"
+        <img src="./assets/arrow.png" data-light-src="./assets/arrow.png" data-dark-src="./assets/arrowDARK.png" alt="Arrow Icon" class="icon arrow"
         onclick="location.href='./#projects'">
     </section>
 
@@ -114,6 +120,22 @@
         <h1 class="title">Projects</h1>
         <div class="experience-details-container">
             <div class="about-containers">
+
+                 <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./assets/CrackDHack.png" alt="xXCrack_D_HackXx" class="project-img">
+                </div>
+                <h2 class="experience-sub-title project-title">Cloud-native IDS</h2>
+                <h3 class="experience-sub-title project-title">xXCrack_D_HackXx</h3>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn">
+                        Live website
+                    </button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/JLopez521/xXCrack_D_HackXx'">
+                        Github
+                    </button>
+                </div>
+            </div>
 
                 <div class="details-container color-container">
                 <div class="article-container">
@@ -190,7 +212,7 @@
             </div>
         </div>
         </div>
-        <img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"
+        <img src="./assets/arrow.png" data-light-src="./assets/arrow.png" data-dark-src="./assets/arrowDARK.png" alt="Arrow Icon" class="icon arrow"
         onclick="location.href='./#experience'">
             </section>
 
@@ -205,42 +227,56 @@
                     <h2 class="experience-sub-title">Languages</h2>
                     <div class="article-container">
                         <article>
-                            <img src="./assets/cpp_logo.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/cpp_logo.png" alt="C++" class="icon">
                             <div>
                                 <h3>C++</h3>
                                 <p>Experienced</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/python.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/python.png" alt="Python" class="icon">
                             <div>
                                 <h3>Python</h3>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/swift.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/bash.png" alt="bash" class="icon">
+                            <div>
+                                <h3>Bash</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/asm.png" alt="assembly" class="icon">
+                            <div>
+                                <h3>Assembly</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/swift.png" alt="Swift" class="icon">
                             <div>
                                 <h3>Swift</h3>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/csharp.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/csharp.png" alt="C#" class="icon">
                             <div>
                                 <h3>C#</h3>
                                 <p>Basic</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/html.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/html.png" alt="HTML" class="icon">
                             <div>
                                 <h3>HTML</h3>
                                 <p>Basic</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/css.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/css.png" alt="CSS" class="icon">
                             <div>
                                 <h3>CSS</h3>
                                 <p>Basic</p>
@@ -253,42 +289,58 @@
                     <h2 class="experience-sub-title">Software</h2>
                     <div class="article-container">
                         <article>
-                            <img src="./assets/unity.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/aws.png" alt="AWS" class="icon">
                             <div>
-                                <h3>Unity</h3>
+                                <h3>AWS</h3>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/tux.png" alt="Experience Icon" class="icon">
-                            <div>
-                                <h3>Unix/Linux</h3>
-                                <p>Intermediate</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
-                            <div>
-                                <h3>Kryptos</h3>
-                                <p>Basic</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/burpsuite.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/burpsuite.png" alt="Burp Suite" class="icon">
                             <div>
                                 <h3>Burp Suite</h3>
-                                <p>Basic</p>
+                                <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/johntheripper.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/gns3.png" alt="gns3" class="icon">
+                            <div>
+                                <h3>GNS3</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+
+                        <article>
+                            <img src="./assets/wireshark.png" alt="wireshark" class="icon">
+                            <div>
+                                <h3>Wireshark</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        
+                        <article>
+                            <img src="./assets/johntheripper.png" alt="John the Ripper" class="icon">
                             <div>
                                 <h3>John the Ripper</h3>
                                 <p>Basic</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/365.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/tux.png" alt="Unix/Linux" class="icon">
+                            <div>
+                                <h3>Unix/Linux</h3>
+                                <p>Advanced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/unity.png" alt="Unity" class="icon">
+                            <div>
+                                <h3>Unity</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/365.png" alt="Microsoft 365" class="icon">
                             <div>
                                 <h3>Microsoft 365</h3>
                                 <p>Experienced</p>
@@ -298,7 +350,7 @@
                 </div>
             </div>
         </div>
-        <img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"
+        <img src="./assets/arrow.png" data-light-src="./assets/arrow.png" data-dark-src="./assets/arrowDARK.png" alt="Arrow Icon" class="icon arrow"
         onclick="location.href='./#Extracurriculars'">
     </section>
 
@@ -310,13 +362,13 @@
                 <div class="details-container">
                     <h2 class="experience-sub-title">Organizations</h2>
                     <div class="article-container">
-                        <article>
+                        <!-- <article>
                             <img src="./assets/OSS.png" alt="Experience Icon" class="icon">
                             <div>
                                 <h3>Offensive Security Society (OSS)</h3>
                                 <p>Read Team Understudy</p>
                             </div>
-                        </article>
+                        </article> -->
                         <article>
                             <img src="./assets/ald.png" alt="Experience Icon" class="icon">
                             <div>
@@ -363,7 +415,7 @@
                             </div>
                         </article>
                         <!-- <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" data-light-src="./assets/checkmark.png" data-dark-src="./assets/checkmarkDARK.png" alt="Experience Icon" class="icon">
                             <div>
                                 <h3>The Salvation Army</h3>
                                 <p>Intermediate</p>
@@ -373,7 +425,7 @@
                 </div>
             </div>
         </div>
-        <img src="./assets/arrow.png" alt="Arrow Icon" class="icon arrow"
+        <img src="./assets/arrow.png" data-light-src="./assets/arrow.png" data-dark-src="./assets/arrowDARK.png" alt="Arrow Icon" class="icon arrow"
         onclick="location.href='./#contact'">
     </section>
 
@@ -383,11 +435,11 @@
         <h1 class="title">Contact Me</h1>
         <div class="contact-info-upper-container">
             <div class="contact-info-container">
-                <img src="./assets/email.png" alt="Email Icon" class="icon contact-icon email-icon">
+                <img src="./assets/email.png" data-light-src="./assets/email.png" data-dark-src="./assets/emailDARK.png" alt="Email Icon" class="icon contact-icon email-icon">
                 <p><a href="mailto:iam@parkeroria.com">iam@parkeroria.com</a></p>
             </div>
             <div class="contact-info-container">
-                <img src="./assets/linkedin.png" alt="LinkedIn Icon" class="icon contact-icon">
+                <img src="./assets/linkedin.png" data-light-src="./assets/linkedin.png" data-dark-src="./assets/linkedinDARK.png" alt="LinkedIn Icon" class="icon contact-icon">
                 <p><a href="https://www.linkedin.com/in/parker-oria/">LinkedIn</a></p>
             </div>
         </div>
