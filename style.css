@@ -384,10 +384,17 @@ article .icon {
 
 #projects {
     position: relative;
+    height: auto;
+    min-height: 96vh;
+    padding-bottom: 4rem;
 }
 
 #projects .about-containers {
     flex-wrap: wrap;
+}
+
+#projects .details-container {
+    flex: 1 1 15rem;
 }
 
 .color-container {
